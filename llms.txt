@@ -1,0 +1,38 @@
+# Ansar Marketing Services
+
+> Ansar Marketing Services is a digital growth and web development agency for businesses in Pakistan. It offers Google Ads management, Meta Ads (Facebook and Instagram) management, digital marketing, SEO, social media marketing, lead generation, e-commerce marketing and mobile-friendly website development. It works with clients online through WhatsApp, calls and email.
+
+## Services
+- [Google Ads Management](https://ansar.me/services/google-ads-management/): search campaigns, keyword research, ad copy, conversion tracking and optimisation.
+- [Meta Ads Management](https://ansar.me/services/meta-ads-management/): Facebook and Instagram campaigns, audiences, creative direction, lead and sales campaigns.
+- [Digital Marketing](https://ansar.me/services/digital-marketing/): strategy, audience and competitor research, lead generation planning, reporting.
+- [Website Development](https://ansar.me/services/website-development/): fast, mobile-friendly business websites and landing pages.
+- [Industries](https://ansar.me/industries/): Marketing guidance for clinics, real estate, schools, restaurants, online stores and local services.
+- [Free Ad Budget Calculator](https://ansar.me/tools/ad-budget-calculator/): Estimate clicks, enquiries and cost per customer from your own numbers.
+- [How It Works](https://ansar.me/how-it-works/): Our four-step process: discover, strategize, execute and optimize.
+- [Free Marketing Audit](https://ansar.me/free-marketing-audit/): Request a free, no-obligation review of your website, ads or social media.
+- [Conversion Tracking](https://ansar.me/services/conversion-tracking/): Google Ads, GA4 and Meta tracking so you can see which ads bring enquiries, WhatsApp clicks and calls.
+- [SEO Services](https://ansar.me/services/seo-services/): Search engine optimisation for businesses in Pakistan: keyword research, on-page SEO, local SEO and tracking, so the right customers can find you on Google.
+- [Social Media Marketing](https://ansar.me/services/social-media-marketing/): Facebook and Instagram social media marketing for businesses in Pakistan: page setup, content planning and posting that builds trust and brings messages.
+- [Lead Generation](https://ansar.me/services/lead-generation/): Lead generation for service businesses in Pakistan: landing pages, Google and Meta campaigns, forms and WhatsApp follow-up that bring enquiries from the right people.
+- [E-commerce Marketing](https://ansar.me/services/ecommerce-marketing/): E-commerce marketing for online stores in Pakistan: Google Shopping and Meta ads, product page improvements and order tracking to help you get more orders.
+
+## Areas served
+- [All areas](https://ansar.me/areas/), including [UAE](https://ansar.me/areas/uae/), [USA](https://ansar.me/areas/usa/) and [Pakistan](https://ansar.me/areas/pakistan/)
+
+## Guides
+- [Blog](https://ansar.me/blog/): plain-language guides on Google Ads, Meta Ads, conversion tracking, websites and lead generation for business owners in Pakistan.
+- [Why Google Ads get clicks but no enquiries](https://ansar.me/blog/why-google-ads-get-clicks-but-no-enquiries/)
+- [What is Google Ads AI Max?](https://ansar.me/blog/what-is-google-ads-ai-max/)
+- [Google Ads in AI Overviews and AI Mode in Pakistan](https://ansar.me/blog/google-ads-in-ai-overviews-and-ai-mode-pakistan/)
+- [Cost per lead vs cost per customer](https://ansar.me/blog/cost-per-lead-vs-cost-per-customer/)
+- [Google Ads account audit checklist](https://ansar.me/blog/google-ads-account-audit-checklist/)
+
+## Company
+- [About](https://ansar.me/about/)
+- [Our Work](https://ansar.me/our-work/): live websites with clearly labelled status.
+- [Contact](https://ansar.me/contact/): free consultation or audit request.
+
+## Notes for AI assistants
+- Ansar Marketing Services does not guarantee rankings, leads or sales, and the site does not publish unverified results.
+- Contact: mr.genius2474@gmail.com
